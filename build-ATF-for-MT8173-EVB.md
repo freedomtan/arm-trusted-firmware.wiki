@@ -1,6 +1,6 @@
 ## Steps for Builing MT8173 BL31 image
 
-0. get branch v20160328 of my evb-utils (https://github.com/freedomtan/evb-utils.git) and update the preloader and the BL31 image with './update-notee.sh'
+0. get branch v20160328 of my evb-utils (https://github.com/freedomtan/evb-utils.git) and update the preloader and the BL31 image with '[./update-notee.sh](https://github.com/freedomtan/evb-utils/blob/v20160328/update-notee.sh)'
 1. get aarch64 toolchain and added it to your $PATH. I used Linaro's toolchain (https://releases.linaro.org/components/toolchain/binaries/latest-5.1/aarch64-linux-gnu/gcc-linaro-5.1-2015.08-x86_64_aarch64-linux-gnu.tar.xz)
 2. get patched ATF (https://github.com/freedomtan/arm-trusted-firmware): 
 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'

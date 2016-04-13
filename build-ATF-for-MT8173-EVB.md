@@ -5,3 +5,8 @@
 2. get patched ATF (https://github.com/freedomtan/arm-trusted-firmware): 
 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'
 3. pack 'build/mt8173/debug/bl31.bin' to an image with the 'mkbl31image' from my evb-utils (e.g., '../evb-utils/mkbl31image build/mt8173/debug/bl31.bin ATF 0xFFFFFFFF 0 bl31-debug.img') and flash it (e.g., 'fastboot flash TEE1 bl31-debug.img')
+
+
+## Dirty hacks to remove ENABLE_PLAT_COMPAT (see [the migration guide](https://github.com/ARM-software/arm-trusted-firmware/blob/master/docs/platform-migration-guide.md) for more details of API changes)
+1. check out the [hacks-for-8173evb-no-compat](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-no-compat) branch
+2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'; then pack the image

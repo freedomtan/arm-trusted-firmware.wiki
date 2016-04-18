@@ -10,3 +10,9 @@
 ## Dirty hacks to remove ENABLE_PLAT_COMPAT (see [the migration guide](https://github.com/ARM-software/arm-trusted-firmware/blob/master/docs/platform-migration-guide.md) for more details of API changes)
 1. check out the [hacks-for-8173evb-no-compat](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-no-compat) branch
 2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'; then pack the image
+
+## Dirty hacks to enable PSCI_EXTENDED_STATE_ID and a bit cleanup
+Removed all calls to deprecated functions
+
+1. check out the [hacks-for-8173evb-w-extended-id](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-w-extended-id) branch
+2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1

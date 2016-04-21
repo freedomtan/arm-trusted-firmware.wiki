@@ -18,7 +18,7 @@ Removed all calls to deprecated functions
 2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1
 
 ## Dirty hacks to enable OS Initiated mode
-need more works to have a real one, but this one somehow works with [a 4.6-rc4 branch|https://git.linaro.org/people/freedom.tan/linux-8173.git/shortlog/refs/heads/v4.6-rc4-mt8173-soc-idle] + SoC idle patches
+need more works to have a real one, but this one somehow works with [a 4.6-rc4 branch](https://git.linaro.org/people/freedom.tan/linux-8173.git/shortlog/refs/heads/v4.6-rc4-mt8173-soc-idle) + SoC idle patches
 
 1. check out the [hacks-for-8173evb-os-initiated-mode](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-os-initiated-mode) branch
 2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1

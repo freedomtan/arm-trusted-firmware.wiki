@@ -6,20 +6,9 @@
 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'
 3. pack 'build/mt8173/debug/bl31.bin' to an image with the 'mkbl31image' from my evb-utils (e.g., '../evb-utils/mkbl31image build/mt8173/debug/bl31.bin ATF 0xFFFFFFFF 0 bl31-debug.img') and flash it (e.g., 'fastboot flash TEE1 bl31-debug.img')
 
+## ATF with OS Initiated mode
+get linux kernel and related SoC idle patches, e.g., [a 4.8-based branch](https://git.linaro.org/people/freedom.tan/linux-8173.git/log/?h=v4.8-mt8173-soc-idle)
 
-## Dirty hacks to remove ENABLE_PLAT_COMPAT (see [the migration guide](https://github.com/ARM-software/arm-trusted-firmware/blob/master/docs/platform-migration-guide.md) for more details of API changes)
-1. check out the [hacks-for-8173evb-no-compat](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-no-compat) branch
-2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1'; then pack the image
-
-## Dirty hacks to enable PSCI_EXTENDED_STATE_ID and a bit cleanup
-Removed all calls to deprecated functions
-
-1. check out the [hacks-for-8173evb-w-extended-id](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-w-extended-id) branch
-2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1'; then pack the image
-
-## Dirty hacks to enable OS Initiated mode
-need more works to have a real one, but this one somehow works with [a 4.6-rc4 branch](https://git.linaro.org/people/freedom.tan/linux-8173.git/shortlog/refs/heads/v4.6-rc4-mt8173-soc-idle) + SoC idle patches
-
-1. check out the [hacks-for-8173evb-os-initiated-mode](https://github.com/freedomtan/arm-trusted-firmware/tree/hacks-for-8173evb-os-initiated-mode) branch
+1. check out recent patches from [recent OSI mode patches] (https://github.com/freedomtan/arm-trusted-firmware/tree/patches-for-8173evb-osi-0206-2017) branch
 2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1'; then pack the image
 

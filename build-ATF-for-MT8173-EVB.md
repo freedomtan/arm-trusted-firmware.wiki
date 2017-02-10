@@ -9,6 +9,6 @@
 ## ATF with OS Initiated mode
 get linux kernel and related SoC idle patches, e.g., a [4.8-based branch](https://git.linaro.org/people/freedom.tan/linux-8173.git/log/?h=v4.8-mt8173-soc-idle) or a [4.10-rc7-based branch](https://git.linaro.org/people/freedom.tan/linux-8173.git/log/?h=v4.10-rc7-mt8173-soc-idle)
 
-1. check out OSI-enabled ATF code from related branches, e.g., the recent [patches-for-8173evb-osi-0206-2016](https://github.com/freedomtan/arm-trusted-firmware/tree/patches-for-8173evb-osi-0206-2017), of my ATF fork
+1. check out OSI-enabled ATF code from related branches, e.g., the recent [patches-for-8173evb-osi-0206-2017](https://github.com/freedomtan/arm-trusted-firmware/tree/patches-for-8173evb-osi-0206-2017), of my ATF fork
 2. 'make CROSS_COMPILE=aarch64-linux-gnu- PLAT=mt8173 DEBUG=1  ERROR_DEPRECATED=1 PSCI_EXTENDED_STATE_ID=1'; then pack the image
 
